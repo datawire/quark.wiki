@@ -1,16 +1,36 @@
-# Dimensions to consider
+# Evaluator Scenarios
 
-## Personas
+## Evaluator Phase 1
 
-- evaluator phase 1: can it do something cool/relevant at all?
-- evaluator phase 2: can it do something cool/relevant in my environment?
-- committed service author
-- committed service user
-- committed protocol author
+Can it do something cool/relevant at all?
 
-The key difference between service author and protocol author is that protocol author will need to debug Quark code, service author will not.
+### Can Quark help talk to something that exists out there?
 
-## Scenarios
+### Steps
+
+- Run slack-bot
+- Look slack-bot, understand how to use Quark's output
+
+> Please comment: What other ways might evaluator phase 1 decide that Quark does something cool or relevant?
+
+## Evaluator Phase 2
+
+Can it do something cool/relevant in my environment?
+
+### Can Quark express a service API I would like to offer?
+
+- Above steps
+- Look at slack.q, understand how to speak HTTP and WS
+- Look at generated code
+
+### Can I use Quark's output in my environment?
+
+- Same-ish as above?
+- ...?
+
+> Please comment: How else might evaluator phase 2, i.e. someone who has decided Quark is interesting, determine whether Quark may be a fit for his/her environment?
+
+# Committed User Scenarios
 
 - Writing a brand new client.q incrementally from scratch
 - Taking an existing example client.q and tweaking it to fit another problem
@@ -18,8 +38,17 @@ The key difference between service author and protocol author is that protocol a
 - Taking an existing/debugged client.q and easily distributing all packages that can be produced from it
 - Taking the output package from client.q (Wheel or JAR or NPM package) and building an app on top of it -- no client.q file required. Can Quark help on this end at all? Maybe generate a skeleton for the user code? Boilerplate? See also: Adaptive (or Thrift or GRPC).
 
+## Personas
 
-Scenarios to consider for java backend
+- committed service author
+- committed service user
+- committed protocol author
+
+The key difference between service author and protocol author is that protocol author will need to debug Quark code, service author will not.
+
+---
+
+# Scenarios to consider for java backend
 
 
 # Writing a brand new client.q incrementally from scratch
@@ -118,7 +147,7 @@ When generating or installing a package from Quark code, we will use the annotat
 
 # Quark Command Line
 
-Outdated...?
+This is in my (ark3) tree, but needs to be reconsidered based on the above discussion.
 
 ```
 Quark compiler.
@@ -135,7 +164,7 @@ Commands (One target language)
   docs                  Emit HTML documentation
   publish               Push installable artifacts to language repository
                         (Maven Central, PyPi, npmjs.org) and show the
-                        corresponding usage commands. NOT IMPLEMENTED
+                        corresponding usage commands.
 
 Developer Commands (One or more target languages, defaults to all)
   compile               Emit code in target language(s) to the output directory
