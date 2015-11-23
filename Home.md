@@ -1,4 +1,4 @@
 Welcome to the Quark wiki!
 
-- [Home](home)
-- [Scenarios]
+- [[Home|Home]]
+- [[Scenarios|Scenarios]]
