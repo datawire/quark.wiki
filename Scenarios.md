@@ -4,6 +4,8 @@
 
 Can it do something cool/relevant at all?
 
+One language which isn't necessarily the user's language is fine
+
 ### Can Quark help talk to something that exists out there?
 
 ### Steps
@@ -16,6 +18,8 @@ Can it do something cool/relevant at all?
 ## Evaluator Phase 2
 
 Can it do something cool/relevant in my environment?
+
+Can I use it in my language? Even better, with my existing toolset?
 
 ### Can Quark express a service API I would like to offer?
 
@@ -44,7 +48,7 @@ Can it do something cool/relevant in my environment?
 - committed service user
 - committed protocol author
 
-The key difference between service author and protocol author is that protocol author will need to debug Quark code, service author will not.
+The key difference between service author and protocol author is that protocol author will need to write and debug Quark code, service author will not (they will use annotations)
 
 ---
 
