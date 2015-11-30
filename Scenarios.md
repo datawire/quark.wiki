@@ -34,6 +34,11 @@ Can I use it in my language? Even better, with my existing toolset?
 
 > Please comment: How else might evaluator phase 2, i.e. someone who has decided Quark is interesting, determine whether Quark may be a fit for his/her environment?
 
+- does it support my languages/toolsets?
+- does it make using my languages/toolsets easier?
+- does it help me test or deploy my app more easily?
+- does it simplify one or more difficult tasks I need to do?
+
 # Committed User Scenarios
 
 - Writing a brand new client.q incrementally from scratch
@@ -48,7 +53,9 @@ Can I use it in my language? Even better, with my existing toolset?
 - committed service user
 - committed protocol author
 
-The key difference between service author and protocol author is that protocol author will need to write and debug Quark code, service author will not (they will use annotations)
+The key difference between service author and protocol author is that protocol author will need to write and debug Quark code, service author likely will not (they will use annotations)
+
+Note: this requires the ability for third party annotation development
 
 ---
 
