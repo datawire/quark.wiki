@@ -1,3 +1,61 @@
+# New discussion
+
+2016-01-22
+
+Install the service client library into my development environment so I can use it from my usual development process. If a needed tool doesn't exists (e.g., Maven), handle it gracefully. This may only be a problem if the user is trying to install all languages; a Node developer is likely to have `npm`, etc.
+
+    quark install java https://example.com/slack.q
+
+Output the generated source code so that the user can build it using the same system he's using to build his own code, and so that he can distribute all the source code (generated code plus whatever he wrote) conveniently. This should also output a list of dependencies in a human-consumable manner, i.e. dependencies.txt.
+
+    quark compile java https://example.com/slack.q
+
+    qbuild
+    |-- dependencies.txt
+    |-- slack
+    |   |-- Channel.java
+    |   |-- SlackClient.java
+    |   |-- ...
+    |   `-- event
+    |       |-- ChannelArchive.java
+    |       |-- ...
+    |       `-- UserTyping.java
+    `-- slack_md
+        |-- Root.java
+        |-- ...
+
+Output the source as above, but additionally include enough packaging metadata so that the library can be installed or pushed to a repository. This should incorporate the dependency information into the packaging metadata.
+
+    quark pkgsrc javascript https://example.com/slack.q
+
+    qbuild
+    |-- index.js
+    |-- package.json
+    |-- slack
+    |   |-- event
+    |   |   `-- index.js
+    |   `-- index.js
+    `-- slack_md
+        `-- index.js
+
+Generate a package artifact that can be installed or redistributed manually. This may not make sense for Java.
+
+    quark package python https://example.com/slack.q
+
+    qbuild
+    `-- slack-0.1.0-py2-none-any.whl
+
+We should figure out some sort of developer setup command too, which would need to be told what sort of build tool for which quark should generate support, e.g., Eclipse or whatever.
+
+    quark develop <mumble>
+
+Another idea for `quark install`: Does it matter whether the compilation et al happens on the server or client? Not really. If it happens on the server, we could offer a lighter command-line utility that just fetches and installs.
+
+    quark install https://example.com/slack/java
+
+    quarkinstall https://example.com/slack/java
+
+
 # Evaluator Scenarios
 
 ## Evaluator Phase 1
