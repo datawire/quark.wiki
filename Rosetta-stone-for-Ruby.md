@@ -148,3 +148,4 @@ Data types
 | List                | Array (subclass)     |
 | Map                 | Hash                 |
 
+Quark `null` value is mapped to Ruby `nil`.
