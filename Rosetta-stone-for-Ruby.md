@@ -136,4 +136,15 @@ import my_package;
 require "my_package"
 ```
 
+Data types
+----------
+
+| Quark               | Ruby                 | 
+|---------------------|----------------------| 
+| Boolean             | TrueClass/FalseClass | 
+| byte/short/int/long | Integer              | 
+| float               | Float                |
+| String              | String               |
+| List                | Array (subclass)     |
+| Map                 | Hash                 |
 
