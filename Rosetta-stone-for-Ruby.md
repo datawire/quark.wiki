@@ -28,7 +28,7 @@ namespace my_namespace {
 ### Ruby
 
 ```ruby
-module MyPackage
+module Quark  # TODO: should be called MyPackage
   module MyNamespace
     # interface MyInterfaced is erased
 
@@ -58,13 +58,13 @@ It's name and version is declared as:
 package MyPackage 1.0.0;
 ```
 
-Quark package maps to a Ruby gem with a top-level module
-of same name as the package.
+Quark package maps to a Ruby gem with a top-level module called `Quark`.
+(In future this module will be called same as the package, that is `MyPackage`).
 
 ```ruby
 require "MyPackage"
 
-p MyPackage # => MyPackage
+p Quark # => Quark
 ```
 
 Interface
@@ -135,3 +135,5 @@ import my_package;
 ```ruby
 require "my_package"
 ```
+
+
