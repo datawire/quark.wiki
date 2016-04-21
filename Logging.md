@@ -30,3 +30,7 @@ Logger topic is always prefixed with `"quark."`
 ## Tracing from quark `main()`
 
 By default quark leaves logging configuration to the application. When testing quark code with quark test harness quark allows logging to be configured within quark. For an example see [logging_config.q](/datawire/quark/blob/master/quarkc/test/emit/logging_config.q)
+
+# Tracing of IO
+
+Quark runtime logs all IO requests and their callbacks using the quark logging facility
